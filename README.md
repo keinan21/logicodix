@@ -184,3 +184,41 @@ Agen AI hanya boleh membuat soal `status: "draf"`. Verifikasi hanya oleh manusia
 | SFX — Cute, Cozy & Magical UI SFX | Nomagician Music            | CC BY 4.0           |
 
 Detail lengkap di [`docs/ASSETS.md`](docs/ASSETS.md) dan [`docs/licenses/`](docs/licenses/).
+
+---
+
+## 🎬 Demo
+
+> Video demo tersedia di folder `docs/` atau dapat diminta ke tim.
+
+Alur yang didemonstrasikan:
+
+1. **Pengenalan** — masalah misinformasi lingkungan di media sosial
+2. **Demo bot** — balapan solo, jeda, feedback, podium
+3. **Demo multiplayer** — 2 jendela berdampingan, matchmaking otomatis
+4. **Evaluasi AI** — badge, pola kesalahan, transparansi
+5. **Arsitektur** — diagram teknikal sistem
+6. **Penutup** — privasi, Green IT, kredit musik
+
+---
+
+## 👥 Tim
+
+| Nama           | Peran                                        |
+| -------------- | -------------------------------------------- |
+| Ravly Ramdhani | Backend · Socket.IO · matchmaking · deploy   |
+| Keinan         | Konten soal · verifikasi sumber · bank soal  |
+| Bagas          | Frontend · UI/UX · desain komponen           |
+| Dhanxxi        | Evaluasi AI · integrasi Gemini · dokumentasi |
+
+---
+
+## 🤝 Kontribusi
+
+1. Fork repo dan buat branch: `git checkout -b feat/nama-fitur`
+2. Baca [`AGENTS.md`](AGENTS.md) — aturan agen AI dan tim berlaku sama untuk kontributor manusia
+3. Jalankan `npm run check && npm test` sebelum commit
+4. Buka PR dengan deskripsi singkat + screenshot bila mengubah tampilan
+5. Soal baru: buat di `content/questions/` dengan `status: "draf"` — verifikasi hanya oleh maintainer
+
+Lihat [`docs/WORKFLOW.md`](docs/WORKFLOW.md) untuk alur kerja lengkap.
